@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-01T18:10:46.874Z",
+ "generatedAt": "2026-12-01T18:15:24.922Z",
  "monitoringSince": "2026-09-17T12:43:37.757Z",
  "services": [
   {
@@ -9,10 +9,10 @@
    "url": "https://studiune.com.br/login",
    "firstSeenOkAt": null,
    "current": {
-    "state": "down",
-    "checkedAt": "2026-12-01T18:10:46.841Z",
-    "httpStatus": null,
-    "latencyMs": null
+    "state": "up",
+    "checkedAt": "2026-12-01T18:15:24.684Z",
+    "httpStatus": 200,
+    "latencyMs": 785
    },
    "daily": {
     "2026-09-17": {
@@ -338,20 +338,14 @@
      "total": 288
     },
     "2026-12-01": {
-     "up": 182,
+     "up": 183,
      "down": 1,
      "degraded": 0,
      "unknown": 0,
-     "total": 183
+     "total": 184
     }
    },
    "recent": [
-    {
-     "at": "2026-12-01T14:05:19.686Z",
-     "outcome": "up",
-     "httpStatus": 200,
-     "latencyMs": 671
-    },
     {
      "at": "2026-12-01T14:10:22.764Z",
      "outcome": "up",
@@ -645,6 +639,12 @@
      "outcome": "down",
      "httpStatus": null,
      "latencyMs": null
+    },
+    {
+     "at": "2026-12-01T18:15:24.684Z",
+     "outcome": "up",
+     "httpStatus": 200,
+     "latencyMs": 785
     }
    ],
    "description": "Login e painel do negócio",
@@ -656,10 +656,10 @@
    "url": "https://studiune.com.br/b/barbearia-teste",
    "firstSeenOkAt": null,
    "current": {
-    "state": "down",
-    "checkedAt": "2026-12-01T18:10:46.873Z",
-    "httpStatus": null,
-    "latencyMs": null
+    "state": "up",
+    "checkedAt": "2026-12-01T18:15:24.703Z",
+    "httpStatus": 200,
+    "latencyMs": 661
    },
    "daily": {
     "2026-09-17": {
@@ -985,20 +985,14 @@
      "total": 288
     },
     "2026-12-01": {
-     "up": 182,
+     "up": 183,
      "down": 1,
      "degraded": 0,
      "unknown": 0,
-     "total": 183
+     "total": 184
     }
    },
    "recent": [
-    {
-     "at": "2026-12-01T14:05:19.693Z",
-     "outcome": "up",
-     "httpStatus": 200,
-     "latencyMs": 642
-    },
     {
      "at": "2026-12-01T14:10:22.788Z",
      "outcome": "up",
@@ -1292,6 +1286,12 @@
      "outcome": "down",
      "httpStatus": null,
      "latencyMs": null
+    },
+    {
+     "at": "2026-12-01T18:15:24.703Z",
+     "outcome": "up",
+     "httpStatus": 200,
+     "latencyMs": 661
     }
    ],
    "description": "Página onde o cliente agenda o horário",
@@ -1303,10 +1303,10 @@
    "url": "https://studiune.com.br/api/health",
    "firstSeenOkAt": "2026-09-17T12:43:37.757Z",
    "current": {
-    "state": "down",
-    "checkedAt": "2026-12-01T18:10:46.874Z",
-    "httpStatus": null,
-    "latencyMs": null
+    "state": "up",
+    "checkedAt": "2026-12-01T18:15:24.922Z",
+    "httpStatus": 200,
+    "latencyMs": 878
    },
    "daily": {
     "2026-09-17": {
@@ -1632,20 +1632,14 @@
      "total": 288
     },
     "2026-12-01": {
-     "up": 182,
+     "up": 183,
      "down": 1,
      "degraded": 0,
      "unknown": 0,
-     "total": 183
+     "total": 184
     }
    },
    "recent": [
-    {
-     "at": "2026-12-01T14:05:19.986Z",
-     "outcome": "up",
-     "httpStatus": 200,
-     "latencyMs": 933
-    },
     {
      "at": "2026-12-01T14:10:22.848Z",
      "outcome": "up",
@@ -1939,6 +1933,12 @@
      "outcome": "down",
      "httpStatus": null,
      "latencyMs": null
+    },
+    {
+     "at": "2026-12-01T18:15:24.922Z",
+     "outcome": "up",
+     "httpStatus": 200,
+     "latencyMs": 878
     }
    ],
    "description": "Servidor da aplicação e conexão com o banco",
