@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T18:01:25.735Z",
+ "generatedAt": "2026-12-28T18:06:35.761Z",
  "monitoringSince": "2026-09-17T12:43:37.757Z",
  "services": [
   {
@@ -9,10 +9,10 @@
    "url": "https://studiune.com.br/login",
    "firstSeenOkAt": null,
    "current": {
-    "state": "up",
-    "checkedAt": "2026-12-28T18:01:25.458Z",
+    "state": "degraded",
+    "checkedAt": "2026-12-28T18:06:35.761Z",
     "httpStatus": 200,
-    "latencyMs": 650
+    "latencyMs": 7365
    },
    "daily": {
     "2026-09-30": {
@@ -438,18 +438,12 @@
     "2026-12-28": {
      "up": 181,
      "down": 0,
-     "degraded": 0,
+     "degraded": 1,
      "unknown": 0,
-     "total": 181
+     "total": 182
     }
    },
    "recent": [
-    {
-     "at": "2026-12-28T13:56:24.337Z",
-     "outcome": "up",
-     "httpStatus": 200,
-     "latencyMs": 629
-    },
     {
      "at": "2026-12-28T14:01:23.771Z",
      "outcome": "up",
@@ -743,6 +737,12 @@
      "outcome": "up",
      "httpStatus": 200,
      "latencyMs": 650
+    },
+    {
+     "at": "2026-12-28T18:06:35.761Z",
+     "outcome": "degraded",
+     "httpStatus": 200,
+     "latencyMs": 7365
     }
    ],
    "description": "Login e painel do negócio",
@@ -755,9 +755,9 @@
    "firstSeenOkAt": null,
    "current": {
     "state": "up",
-    "checkedAt": "2026-12-28T18:01:25.504Z",
+    "checkedAt": "2026-12-28T18:06:32.678Z",
     "httpStatus": 200,
-    "latencyMs": 640
+    "latencyMs": 4159
    },
    "daily": {
     "2026-09-30": {
@@ -1181,20 +1181,14 @@
      "total": 288
     },
     "2026-12-28": {
-     "up": 181,
+     "up": 182,
      "down": 0,
      "degraded": 0,
      "unknown": 0,
-     "total": 181
+     "total": 182
     }
    },
    "recent": [
-    {
-     "at": "2026-12-28T13:56:24.354Z",
-     "outcome": "up",
-     "httpStatus": 200,
-     "latencyMs": 594
-    },
     {
      "at": "2026-12-28T14:01:23.777Z",
      "outcome": "up",
@@ -1488,6 +1482,12 @@
      "outcome": "up",
      "httpStatus": 200,
      "latencyMs": 640
+    },
+    {
+     "at": "2026-12-28T18:06:32.678Z",
+     "outcome": "up",
+     "httpStatus": 200,
+     "latencyMs": 4159
     }
    ],
    "description": "Página onde o cliente agenda o horário",
@@ -1500,9 +1500,9 @@
    "firstSeenOkAt": "2026-09-17T12:43:37.757Z",
    "current": {
     "state": "up",
-    "checkedAt": "2026-12-28T18:01:25.735Z",
+    "checkedAt": "2026-12-28T18:06:32.963Z",
     "httpStatus": 200,
-    "latencyMs": 869
+    "latencyMs": 4443
    },
    "daily": {
     "2026-09-30": {
@@ -1926,20 +1926,14 @@
      "total": 288
     },
     "2026-12-28": {
-     "up": 181,
+     "up": 182,
      "down": 0,
      "degraded": 0,
      "unknown": 0,
-     "total": 181
+     "total": 182
     }
    },
    "recent": [
-    {
-     "at": "2026-12-28T13:56:24.619Z",
-     "outcome": "up",
-     "httpStatus": 200,
-     "latencyMs": 857
-    },
     {
      "at": "2026-12-28T14:01:24.063Z",
      "outcome": "up",
@@ -2233,6 +2227,12 @@
      "outcome": "up",
      "httpStatus": 200,
      "latencyMs": 869
+    },
+    {
+     "at": "2026-12-28T18:06:32.963Z",
+     "outcome": "up",
+     "httpStatus": 200,
+     "latencyMs": 4443
     }
    ],
    "description": "Servidor da aplicação e conexão com o banco",
